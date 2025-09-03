@@ -1,0 +1,5 @@
+Pada mata kuliah praktikum kontrol cerdas ini kami melakukan percobaan mendeteki objek berwarna. 
+Software yang perlu di instal adalah Visual Studio Code, Phyton, Git Bash. sebelum melakukan praktikum harus terinstal dan di pastikan untuk softwarenya dapat diinstal sesuai window dan tidak ada eror.
+Git Bash digunakan untuk cloning, Phyton digunakan untuk menjalankan program, Visual Studio Code digunakan untuk running, sebelum running restart terlebih dahulu agar dapat menjalankan aplikasinya.
+Setelah di running, hasil nya  dapat mendeteksi warna merah, kuning, hijau, dan biru pada kamera Pc yang sudah di masukkan coding tersebut, selain warna tersebut tidak dapat terdeteksi karena sudah di program sesuai warna.  
+Untuk kendala pada percobaan ini objek warna bisa terdeteksi jika dukungan cahayajuga baik, jika cahaya terlalu silau pada lamera laptop objek warna tidak terdeteksi
